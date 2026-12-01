@@ -1,0 +1,45 @@
+{
+  "count": 2,
+  "results": [
+    {
+      "ip": "8.8.8.8",
+      "ip_version": 4,
+      "bogon": false,
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "US",
+        "area": "NA",
+        "latitude": 37.2828,
+        "longitude": -92.7249,
+        "confidence_level": "country",
+        "accuracy_radius_km": 2047
+      },
+      "network": {
+        "asn": 15169,
+        "org": "Google LLC",
+        "org_type": "cloud",
+        "network_type": "cloud"
+      },
+      "security": {
+        "is_cloud": true,
+        "is_datacenter": true,
+        "is_vpn": false,
+        "is_proxy": false,
+        "is_tor": false,
+        "is_relay": false,
+        "is_abuser": false,
+        "is_mobile": false,
+        "is_satellite": false,
+        "is_anycast": false,
+        "is_ixp": false,
+        "is_bogon": false
+      }
+    },
+    {
+      "ip": "1.1.1.0/24",
+      "error": "invalid_ip",
+      "message": "Provide a valid IPv4 or IPv6 address."
+    }
+  ]
+}

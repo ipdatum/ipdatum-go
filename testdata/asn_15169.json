@@ -1,0 +1,30 @@
+{
+  "asn": 15169,
+  "as_label": "AS15169",
+  "org": "Google LLC",
+  "org_type": "cloud",
+  "country": "US",
+  "rdap": {
+    "handle": "AS15169",
+    "name": "GOOGLE",
+    "type": null,
+    "country": null,
+    "start_address": null,
+    "end_address": null,
+    "cidrs": [],
+    "status": ["active"],
+    "port43": "whois.arin.net",
+    "events": {
+      "last changed": "2012-02-24T09:44:34-05:00",
+      "registration": "2000-03-30T00:00:00-05:00"
+    },
+    "entities": [
+      {
+        "handle": "GOGL",
+        "roles": ["registrant"],
+        "name": "Google LLC",
+        "email": null
+      }
+    ]
+  }
+}

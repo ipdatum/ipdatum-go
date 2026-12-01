@@ -1,0 +1,35 @@
+{
+  "ip": "88.198.47.21",
+  "ip_version": 4,
+  "bogon": false,
+  "location": {
+    "city": "Falkenstein",
+    "region": "DE-SN",
+    "country": "DE",
+    "area": "EU",
+    "latitude": 50.4779,
+    "longitude": 12.3713,
+    "confidence_level": "city",
+    "accuracy_radius_km": 25
+  },
+  "network": {
+    "asn": 24940,
+    "org": "Hetzner Online",
+    "org_type": "cloud",
+    "network_type": "hosting"
+  },
+  "security": {
+    "is_cloud": true,
+    "is_datacenter": true,
+    "is_vpn": false,
+    "is_proxy": false,
+    "is_tor": false,
+    "is_relay": false,
+    "is_abuser": false,
+    "is_mobile": false,
+    "is_satellite": false,
+    "is_anycast": false,
+    "is_ixp": false,
+    "is_bogon": false
+  }
+}
